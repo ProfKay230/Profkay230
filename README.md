@@ -20,12 +20,79 @@ B.Tech. Ecotourism and Wildlife Management
 
 ✅ Google Cloud Professional Certificate (Coursera)
 
-Certificate:
+Verify Certificate:
 https://coursera.org/share/a867dc58988e8af726ef995f513accbb
 
-Currently preparing for:
+Currently Working Towards:
 
-- Google Professional Cloud Architect (PCA)
+- IBM DevOps and Software Engineering Professional Certificate
+- Building 10 Google Cloud portfolio projects
+- Preparing for the Google Professional Cloud Architect (PCA) certification
+
+---
+
+## 🚀 Currently Learning
+
+- Git & GitHub
+- Linux
+- DevOps
+- Docker
+- Kubernetes {GKE}
+- Terraform
+- CI/CD
+- Google Cloud Architecture
+
+---
+
+## ☁️ Google Cloud Skills
+
+- Compute Engine
+- Cloud Storage
+- VPC Networking
+- IAM
+- Cloud SQL
+- Cloud Run
+- Kubernetes Engine (GKE)
+- Cloud Build
+- Cloud Monitoring
+- Load Balancing
+
+---
+
+## 📂 Portfolio Projects
+
+Coming soon...
+
+- 🌐 Static Website Hosting
+- 🖥 Compute Engine Web Server
+- 💾 Cloud Storage Backup
+- 🚀 Cloud Run Application
+- 🔄 Cloud Build CI/CD Pipeline
+- ☸️ Kubernetes on GKE
+- 🌍 Global Load Balancer
+- 📊 Cloud Monitoring
+- 🏗 Terraform Infrastructure
+- 🏢 Production Cloud Architecture
+
+---
+
+## 🎯 2026 Goals
+
+- Build 10 production-quality cloud projects
+- Earn the Google Professional Cloud Architect certification
+- Complete the IBM Devops Professional Certificate
+- Earn the Google Professional Cloud Architect certification
+- Contribute to open-source projects
+- Land my first Cloud Engineering role
+
+---
+
+## 📫 Connect With Me
+
+GitHub:
+https://github.com/ProfKay230
+
+Thanks for visiting my profile! 🚀
 
 ---
 
